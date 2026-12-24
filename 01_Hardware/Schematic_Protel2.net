@@ -1,0 +1,1347 @@
+PROTEL NETLIST 2.0
+[
+DESIGNATOR
+U1
+FOOTPRINT
+QFN-48_L6.0-W6.0-P0.40-BL-EP3.8
+PARTTYPE
+NRF52832-QFAA-R
+DESCRIPTION
+频率范围:-;接口类型:I2C；UART；SPI;应用领域:蓝牙;数据速率:2Mbps;灵敏度:-96dBm;典型应用频率:2.4GHz;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+NRF52832-QFAA-R
+Designator
+U1
+Device
+NRF52832-QFAA-R
+Unique ID
+gge1
+Name
+NRF52832-QFAA-R
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+NORDIC
+Manufacturer Part
+NRF52832-QFAA-R
+Supplier
+LCSC
+Supplier Part
+NRF52832-QFAA-R.1
+LCSC Part Name
+2.4 GHz收发器，蓝牙低功耗模式
+Supplier Footprint
+QFN-48-EP(6x6)
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/NRF52832-QFAA-R/78669.html
+Frequency Range
+-
+Interface
+I2C；UART；SPI
+Voltage - Supply
+1.7V~3.6V
+Applications
+蓝牙
+Output Power
+4dBm
+Data Rate
+2Mbps
+Current Of Transmitting
+5.3mA
+Sensitivity
+-96dBm
+Receive Current
+5.4mA
+Typical Application Frequency
+2.4GHz
+Operating Temperature
+-40℃~+85℃
+Type
+收发器
+Features
+-
+Description
+频率范围:-;接口类型:I2C；UART；SPI;应用领域:蓝牙;数据速率:2Mbps;灵敏度:-96dBm;典型应用频率:2.4GHz;
+Value
+NRF52832-QFAA-R
+3D Model Title
+QFN-48_L6.0-W6.0-P0.40-BL-EP3.8
+
+*
+]
+[
+DESIGNATOR
+Y1
+FOOTPRINT
+CRYSTAL-SMD_4P-L2.0-W1.6-BL
+PARTTYPE
+ECS-320-8-37CKM
+DESCRIPTION
+频率:32MHz;常温频差:±10ppm;负载电容:8pF;频率稳定度:±10ppm;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+ECS-320-8-37CKM
+Designator
+Y1
+Device
+ECS-320-8-37CKM
+Unique ID
+gge2
+Name
+32 MHz
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+ECS
+Manufacturer Part
+ECS-320-8-37CKM
+Supplier
+LCSC
+Supplier Part
+ECS-320-8-37CKM.1
+LCSC Part Name
+32MHz ±10ppm 8pF
+Supplier Footprint
+SMD2016-4P
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/ECS-320-8-37CKM/361698.html
+Value
+32 MHz
+Normal temperature Frequency Tolerance
+±10ppm
+Load Capacitance
+8pF
+Frequency Stability
+±10ppm
+Equivalent Series Resistance(ESR)
+60Ω
+Operating Temperature
+-20℃~+70℃
+Description
+频率:32MHz;常温频差:±10ppm;负载电容:8pF;频率稳定度:±10ppm;
+3D Model Title
+CRYSTAL-SMD_4P-L2.0-W1.6-BL
+
+*
+]
+[
+DESIGNATOR
+ANT1
+FOOTPRINT
+ANT-SMD_L3.2-W1.6
+PARTTYPE
+2450AT18A100E
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+2450AT18A100E
+Designator
+ANT1
+Device
+2450AT18A100E
+Unique ID
+gge3
+Name
+2450AT18A100E
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+JOHANSON(约翰逊)
+Manufacturer Part
+2450AT18A100E
+Supplier
+LCSC
+Supplier Part
+2450AT18A100E.1
+LCSC Part Name
+
+Supplier Footprint
+
+JLCPCB Part Class
+
+Datasheet
+
+Antenna Type
+
+Frequency(Center/Band)
+
+Bandwidth
+
+Peak Gain
+
+Impedance
+
+Power
+
+VSWR
+
+Operating Temperature
+
+Connector Type
+
+Length
+
+Width
+
+Height
+
+Description
+
+Value
+
+3D Model Title
+ANT-SMD_L3.2-W1.6-H1.3
+
+*
+]
+[
+DESIGNATOR
+C3
+FOOTPRINT
+C0603
+PARTTYPE
+GRM1885C1HR80WA01D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM1885C1HR80WA01D
+Designator
+C3
+Device
+GRM1885C1HR80WA01D
+Unique ID
+gge4
+Name
+0.8 pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM1885C1HR80WA01D
+Supplier
+LCSC
+Supplier Part
+C907996
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+0.8 pF
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+L1
+FOOTPRINT
+IND-SMD_L1.7-W1.0-SCW1608C39NJST
+PARTTYPE
+LQW18AN3N9G80D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+LQW18AN3N9G80D
+Designator
+L1
+Device
+LQW18AN3N9G80D
+Unique ID
+gge5
+Name
+3.9 nH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+LQW18AN3N9G80D
+Supplier
+LCSC
+Supplier Part
+C7521726
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+3.9 nH
+Tolerance
+
+Current Rating
+
+DC Resistance(DCR)
+
+Description
+
+3D Model Title
+IND-SMD_L1.7-W1.0-SCW1608C39NJST
+Q @ Frequency
+30@250MHz
+Frequency - Self Resonant
+10GHz
+Type
+绕线片式电感
+
+*
+]
+[
+DESIGNATOR
+C1
+FOOTPRINT
+C0603
+PARTTYPE
+GRM1885C1H120GA01D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM1885C1H120GA01D
+Designator
+C1
+Device
+GRM1885C1H120GA01D
+Unique ID
+gge7
+Name
+12pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM1885C1H120GA01D
+Supplier
+LCSC
+Supplier Part
+C426329
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+12pF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C2
+FOOTPRINT
+C0603
+PARTTYPE
+GRM1885C1H120GA01D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM1885C1H120GA01D
+Designator
+C2
+Device
+GRM1885C1H120GA01D
+Unique ID
+gge8
+Name
+12pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM1885C1H120GA01D
+Supplier
+LCSC
+Supplier Part
+C426329
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+12pF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C4
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C4
+Device
+CL10B104KB8NNNC
+Unique ID
+gge9
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C5
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C5
+Device
+CL10B104KB8NNNC
+Unique ID
+gge10
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C7
+FOOTPRINT
+C0603
+PARTTYPE
+GRM1885C1H101JA01D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM1885C1H101JA01D
+Designator
+C7
+Device
+GRM1885C1H101JA01D
+Unique ID
+gge11
+Name
+100pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM1885C1H101JA01D
+Supplier
+LCSC
+Supplier Part
+C71664
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100pF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C8
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B104KB8NNNC
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B104KB8NNNC
+Designator
+C8
+Device
+CL10B104KB8NNNC
+Unique ID
+gge12
+Name
+100nF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B104KB8NNNC
+Supplier
+LCSC
+Supplier Part
+C1591
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+100nF
+Tolerance
+
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C9
+FOOTPRINT
+C0603
+PARTTYPE
+CL10A475KP8NNNC
+DESCRIPTION
+容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10A475KP8NNNC
+Designator
+C9
+Device
+CL10A475KP8NNNC
+Unique ID
+gge13
+Name
+4.7uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10A475KP8NNNC
+Supplier
+LCSC
+Supplier Part
+CL10A475KP8NNNC.1
+LCSC Part Name
+4.7uF ±10% 10V
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html
+Value
+4.7uF
+Tolerance
+±10%
+Voltage Rating
+10V
+Temperature Coefficient
+X5R
+Description
+容值:4.7uF;精度:±10%;额定电压:10V;温度系数:X5R;
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+C10
+FOOTPRINT
+C0603
+PARTTYPE
+CL10B105KA8NNNC
+DESCRIPTION
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+CL10B105KA8NNNC
+Designator
+C10
+Device
+CL10B105KA8NNNC
+Unique ID
+gge14
+Name
+1.0uF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+SAMSUNG(三星)
+Manufacturer Part
+CL10B105KA8NNNC
+Supplier
+LCSC
+Supplier Part
+CL10B105KA8NNNC.1
+LCSC Part Name
+1uF ±10% 25V
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/CL10B105KA8NNNC/30690.html
+Value
+1.0uF
+Tolerance
+±10%
+Voltage Rating
+25V
+Temperature Coefficient
+X7R
+Description
+容值:1uF;精度:±10%;额定电压:25V;温度系数:X7R;
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+L2
+FOOTPRINT
+L0603
+PARTTYPE
+MLZ1608M100WT000
+DESCRIPTION
+电感值:10uH;精度:±20%;额定电流:250mA;饱和电流(Isat):90mA;直流电阻(DCR):1.05Ω;
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+MLZ1608M100WT000
+Designator
+L2
+Device
+MLZ1608M100WT000
+Unique ID
+gge17
+Name
+10uH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+TDK
+Manufacturer Part
+MLZ1608M100WT000
+Supplier
+LCSC
+Supplier Part
+MLZ1608M100WT000.1
+LCSC Part Name
+10uH ±20% 90mA
+Supplier Footprint
+0603
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/MLZ1608M100WT000/77925.html
+Value
+10uH
+Tolerance
+±20%
+Current Rating
+250mA
+Current - Saturation (Isat)
+90mA
+DC Resistance(DCR)
+1.05Ω
+Q @ Frequency
+-
+Frequency - Self Resonant
+2MHz
+Type
+叠层电感
+Description
+电感值:10uH;精度:±20%;额定电流:250mA;饱和电流(Isat):90mA;直流电阻(DCR):1.05Ω;
+3D Model Title
+L0603_L1.6-W0.8-H0.5_BEAD
+
+*
+]
+[
+DESIGNATOR
+L3
+FOOTPRINT
+L0603
+PARTTYPE
+LQW18AN15NG00D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+LQW18AN15NG00D
+Designator
+L3
+Device
+LQW18AN15NG00D
+Unique ID
+gge18
+Name
+15nH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+LQW18AN15NG00D
+Supplier
+LCSC
+Supplier Part
+C86132
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Description
+
+Value
+15nH
+3D Model Title
+L0603_L1.6-W0.8-H0.5_BEAD
+Tolerance
+±2%
+Current Rating
+600mA
+Current - Saturation(Isat)
+-
+DC Resistance(DCR)
+130mΩ
+Type
+非屏蔽电感
+Ratings
+-
+
+*
+]
+[
+DESIGNATOR
+BT1
+FOOTPRINT
+BAT-SMD_3034TR
+PARTTYPE
+3034TR
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+3034TR
+Designator
+BT1
+Device
+3034TR
+Unique ID
+gge24
+Name
+CR2032
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+Keystone
+Manufacturer Part
+3034TR
+Supplier
+LCSC
+Supplier Part
+3034TR.1
+LCSC Part Name
+电池扣 3034TR
+Supplier Footprint
+-
+JLCPCB Part Class
+Extended Part
+Datasheet
+https://item.szlcsc.com/datasheet/3034TR/5909112.html
+Description
+
+Value
+CR2032
+3D Model Title
+BAT-SMD_3034TR
+
+*
+]
+[
+DESIGNATOR
+C11
+FOOTPRINT
+C0603
+PARTTYPE
+GRM1885C1H1R0BA01D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+GRM1885C1H1R0BA01D
+Designator
+C11
+Device
+GRM1885C1H1R0BA01D
+Unique ID
+gge30
+Name
+1.0pF
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+GRM1885C1H1R0BA01D
+Supplier
+LCSC
+Supplier Part
+C77028
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+1.0pF
+Voltage Rating
+
+Temperature Coefficient
+
+Description
+
+3D Model Title
+C0603_L1.6-W0.8-H0.8
+
+*
+]
+[
+DESIGNATOR
+L4
+FOOTPRINT
+L0603
+PARTTYPE
+B82496C3279Z000
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+B82496C3279Z000
+Designator
+L4
+Device
+B82496C3279Z000
+Unique ID
+gge31
+Name
+2.7nH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+TDK
+Manufacturer Part
+B82496C3279Z000
+Supplier
+LCSC
+Supplier Part
+C2050276
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+2.7nH
+Description
+
+3D Model Title
+L0603_L1.6-W0.8-H0.5_BEAD
+Rated Current
+1.4A
+Saturation Current (Isat)
+-
+DC Resistance (DCR)
+40mΩ
+Q @ Freq
+14@100MHz
+Frequency - Self Resonant
+10GHz
+Ratings
+-
+
+*
+]
+[
+DESIGNATOR
+L5
+FOOTPRINT
+IND-SMD_L1.7-W1.0-SCW1608C39NJST
+PARTTYPE
+LQW18AN3N9G80D
+DESCRIPTION
+
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Symbol
+LQW18AN3N9G80D
+Designator
+L5
+Device
+LQW18AN3N9G80D
+Unique ID
+gge32
+Name
+3.9nH
+Reuse Block
+
+Group ID
+
+Channel ID
+
+Manufacturer
+muRata(村田)
+Manufacturer Part
+LQW18AN3N9G80D
+Supplier
+LCSC
+Supplier Part
+C7521726
+LCSC Part Name
+
+Supplier Footprint
+0603
+JLCPCB Part Class
+
+Datasheet
+
+Value
+3.9 nH
+Tolerance
+
+Current Rating
+
+DC Resistance(DCR)
+
+Description
+
+3D Model Title
+IND-SMD_L1.7-W1.0-SCW1608C39NJST
+Q @ Frequency
+30@250MHz
+Frequency - Self Resonant
+10GHz
+Type
+绕线片式电感
+
+*
+]
+(
+DEC1 
+U1-1 NRF52832-QFAA-R-DEC1 Passive 
+C4-1 CL10B104KB8NNNC-1 Passive 
+)
+(
+VBAT 
+U1-13 NRF52832-QFAA-R-VDD Passive 
+U1-36 NRF52832-QFAA-R-VDD Passive 
+U1-48 NRF52832-QFAA-R-VDD Passive 
+C5-1 CL10B104KB8NNNC-1 Passive 
+C8-1 CL10B104KB8NNNC-1 Passive 
+C9-1 CL10A475KP8NNNC-1 Input   
+BT1-1 3034TR-1 Input   
+BT1-3 3034TR-3 Input   
+)
+(
+NRESET 
+U1-24 NRF52832-QFAA-R-P0.21/RESET Passive 
+)
+(
+SWDCLK 
+U1-25 NRF52832-QFAA-R-SWDCLK Passive 
+)
+(
+SWDIO 
+U1-26 NRF52832-QFAA-R-SWDIO Passive 
+)
+(
+RF_ANT_PIN 
+U1-30 NRF52832-QFAA-R-ANT Passive 
+C3-2 GRM1885C1HR80WA01D-2 Passive 
+L1-1 LQW18AN3N9G80D-1 Passive 
+)
+(
+GND 
+U1-31 NRF52832-QFAA-R-VSS Passive 
+U1-37 NRF52832-QFAA-R-P0.25 Passive 
+U1-38 NRF52832-QFAA-R-P0.26 Passive 
+U1-45 NRF52832-QFAA-R-VSS Passive 
+U1-49 NRF52832-QFAA-R-EP Passive 
+Y1-4 ECS-320-8-37CKM-GND Input   
+Y1-2 ECS-320-8-37CKM-GND Input   
+C3-1 GRM1885C1HR80WA01D-1 Passive 
+C1-2 GRM1885C1H120GA01D-2 Passive 
+C2-2 GRM1885C1H120GA01D-2 Passive 
+C4-2 CL10B104KB8NNNC-2 Passive 
+C5-2 CL10B104KB8NNNC-2 Passive 
+C7-2 GRM1885C1H101JA01D-2 Input   
+C8-2 CL10B104KB8NNNC-2 Passive 
+C9-2 CL10A475KP8NNNC-2 Input   
+C10-2 CL10B105KA8NNNC-2 Input   
+BT1-2 3034TR-2 Input   
+L4-2 B82496C3279Z000-2 Passive 
+)
+(
+DEC3 
+U1-33 NRF52832-QFAA-R-DEC3 Passive 
+C7-1 GRM1885C1H101JA01D-1 Input   
+)
+(
+XC1 
+U1-34 NRF52832-QFAA-R-XC1 Passive 
+Y1-1 ECS-320-8-37CKM-1 Input   
+C1-1 GRM1885C1H120GA01D-1 Passive 
+)
+(
+XC2 
+U1-35 NRF52832-QFAA-R-XC2 Passive 
+Y1-3 ECS-320-8-37CKM-3 Input   
+C2-1 GRM1885C1H120GA01D-1 Passive 
+)
+(
+DEC4 
+U1-46 NRF52832-QFAA-R-DEC4 Passive 
+C10-1 CL10B105KA8NNNC-1 Input   
+L3-2 LQW18AN15NG00D-2 Passive 
+)
+(
+DCC 
+U1-47 NRF52832-QFAA-R-DCC Passive 
+L2-1 MLZ1608M100WT000-1 Passive 
+)
+(
+ANT_FEED 
+ANT1-1 2450AT18A100E-ANT Passive 
+L5-2 LQW18AN3N9G80D-2 Passive 
+)
+(
+RF_50 
+L1-2 LQW18AN3N9G80D-2 Passive 
+C11-1 GRM1885C1H1R0BA01D-1 Passive 
+)
+(
+DCDC_L 
+L2-2 MLZ1608M100WT000-2 Passive 
+L3-1 LQW18AN15NG00D-1 Passive 
+)
+(
+ANT_TUNE 
+C11-2 GRM1885C1H1R0BA01D-2 Passive 
+L4-1 B82496C3279Z000-1 Passive 
+L5-1 LQW18AN3N9G80D-1 Passive 
+)

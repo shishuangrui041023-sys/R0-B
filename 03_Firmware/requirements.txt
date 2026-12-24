@@ -1,0 +1,4 @@
+cryptography>=43,<52
+pyzipper==0.4.0
+PyYAML>=6.0.1,<7
+bleak>=0.22,<4

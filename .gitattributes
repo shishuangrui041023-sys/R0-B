@@ -1,0 +1,15 @@
+# Preserve vendor files, export formats, and prebuilt images byte-for-byte.
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.ld text eol=lf
+*.yml text eol=lf
+*.jpg binary
+*.png binary
+*.xlsx binary
+*.epro2 binary
+*.zip binary
+*.bin binary
+03_Firmware/include/** linguist-vendored
+03_Firmware/prebuilt/** linguist-generated
